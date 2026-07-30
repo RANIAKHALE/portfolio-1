@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Bootstrap 5 CSS (لـ Navbar, Form, Buttons فقط) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (من Bootstrap) -->
+    <nav class="navbar navbar-dark bg-dark sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" href="#">🚀 My Portfolio</a>
+            <!-- Button من Bootstrap -->
+            <button class="btn btn-outline-warning btn-sm" onclick="changeTheme()">🌙 Dark Mode</button>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION (تنسيق CSS عادي) -->
+    <header class="hero-section">
+        <h1>Hello, I'm Alex 👋</h1>
+        <p>Welcome to my first web development project!</p>
+    </header>
+
+    <!-- 3. ABOUT ME SECTION (Flexbox بـ CSS) -->
+    <section class="about-section">
+        <h2>About Me</h2>
+        <p>I am 13 years old and I love coding websites using HTML, CSS, Flexbox, and JavaScript!</p>
+        
+        <!-- Badges من Bootstrap -->
+        <div class="skills-container">
+            <span class="badge bg-danger p-2 fs-6">HTML</span>
+            <span class="badge bg-primary p-2 fs-6">CSS</span>
+            <span class="badge bg-warning text-dark p-2 fs-6">JavaScript</span>
+            <span class="badge bg-purple p-2 fs-6" style="background: #6f42c1; color: white;">Bootstrap</span>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (Flexbox كامل بـ CSS) -->
+    <section class="projects-section" id="projects-area">
+        <h2>My Projects</h2>
+        
+        <!-- Flexbox Container -->
+        <div class="projects-container">
+            
+            <!-- Card 1 -->
+            <div class="my-card">
+                <img src="https://via.placeholder.com/300x180" alt="Project 1">
+                <div class="card-content">
+                    <h3>Gaming Page</h3>
+                    <p>A simple gaming fan page built with HTML & CSS.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="my-card">
+                <img src="https://via.placeholder.com/300x180" alt="Project 2">
+                <div class="card-content">
+                    <h3>Healthy Living Site</h3>
+                    <p>A website about healthy habits and wellness tips.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="my-card">
+                <img src="https://via.placeholder.com/300x180" alt="Project 3">
+                <div class="card-content">
+                    <h3>Quiz App</h3>
+                    <p>An interactive logic quiz created using JavaScript.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Button من Bootstrap -->
+        <div class="like-btn-wrapper">
+            <button class="btn btn-danger btn-lg" onclick="giveLike()">❤️ Show Love: <span id="like-number">0</span> Likes</button>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION (Form من Bootstrap) -->
+    <section class="contact-section">
+        <h2>Contact Me</h2>
+        
+        <form class="contact-form">
+            <div class="mb-3">
+                <label class="form-label fw-bold">Your Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label fw-bold">Message</label>
+                <textarea class="form-control" rows="3" placeholder="Write a message..."></textarea>
+            </div>
+            <!-- Button من Bootstrap -->
+            <button type="button" class="btn btn-dark w-100" onclick="showMessage()">Send Message</button>
+        </form>
+        
+        <!-- Alert من Bootstrap -->
+        <div id="form-alert" class="alert alert-success mt-3 d-none text-center" role="alert">
+            Thank you! Your message was sent successfully. 🎉
+        </div>
+    </section>
+
+    <!-- FOOTER (CSS عادي) -->
+    <footer class="my-footer">
+        <p>Created with ❤️ by Students</p>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
